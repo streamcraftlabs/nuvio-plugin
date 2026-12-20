@@ -1,14 +1,14 @@
 {
   "name": "Global TMDB Nuvio Plugins",
-  "version": "1.1.0",
+  "version": "1.1.1",
   "description": "Multi-provider global TMDB webstream plugins for Nuvio (VidRock, VidNest, VidLink, VixSrc, HiAnime) up to 4K/1080p/720p with built-in multi-language subtitles.",
   "author": "streamcraftlabs",
   "scrapers": [
     {
       "id": "support",
       "name": "♡ Support CraftLab",
-      "description": "Optional weekly support reminder (1080p QRIS & Crypto USDT video on days 7, 14, 21, 28).",
-      "version": "1.0.2",
+      "description": "Optional weekly support reminder (1080p Crypto BTC/USDT & QRIS video on days 7, 14, 21, 28).",
+      "version": "1.0.3",
       "author": "streamcraftlabs",
       "supportedTypes": [
         "movie",
