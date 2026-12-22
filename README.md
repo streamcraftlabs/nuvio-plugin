@@ -53,8 +53,10 @@ All providers resolve titles automatically using **TMDB & IMDb IDs** and pull th
 3. Select **Add Repository** / **Install from URL** and paste:
 
 ```text
-https://raw.githubusercontent.com/streamcraftlabs/nuvio-plugin/main/manifest.json
+https://cdn.jsdelivr.net/gh/streamcraftlabs/nuvio-plugin@main/manifest.json
 ```
+
+*(Alternative direct GitHub URL: `https://raw.githubusercontent.com/streamcraftlabs/nuvio-plugin/main/manifest.json`)*
 
 4. Enable the providers (**HiAnime**, **VidLink**, **VidNest**, **VidRock**, **VixSrc**) and save.
 
