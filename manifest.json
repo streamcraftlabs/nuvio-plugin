@@ -1,6 +1,6 @@
 {
   "name": "Global TMDB Nuvio Plugin",
-  "version": "2.0.0",
+  "version": "2.0.1",
   "description": "Unified global TMDB & IMDb webstream provider (VidRock, VidNest, VidLink, VixSrc, HiAnime) up to 4K (2160p) with built-in multi-language subtitles.",
   "author": "streamcraftlabs",
   "scrapers": [
@@ -8,7 +8,7 @@
       "id": "tmdbstream",
       "name": "TMDBStream",
       "description": "Unified global TMDB & IMDb provider (VidRock, VidNest, VidLink, VixSrc, HiAnime) up to 4K (2160p) with built-in multi-language subtitles.",
-      "version": "2.0.0",
+      "version": "2.0.1",
       "author": "streamcraftlabs",
       "supportedTypes": [
         "movie",
