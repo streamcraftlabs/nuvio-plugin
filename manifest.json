@@ -1,6 +1,6 @@
 {
   "name": "Global TMDB Nuvio Plugins",
-  "version": "2.1.0",
+  "version": "2.1.1",
   "description": "Multi-provider global TMDB webstream plugins for Nuvio (VidRock, VidNest, VidLink, VixSrc, HiAnime) up to 4K (2160p) with built-in multi-language subtitles.",
   "author": "streamcraftlabs",
   "scrapers": [
@@ -8,7 +8,7 @@
       "id": "vidrock",
       "name": "VidRock",
       "description": "Atlas & Nova original-voice HLS Movies, TV Series & Anime from VidRock with built-in multi-language subtitles.",
-      "version": "2.1.0",
+      "version": "2.1.1",
       "author": "streamcraftlabs",
       "supportedTypes": [
         "movie",
@@ -31,7 +31,7 @@
       "id": "vidnest",
       "name": "VidNest",
       "description": "FlixHQ HLS Movies & TV Series up to 4K (2160p/1080p/720p) via VidNest with built-in multi-language subtitles.",
-      "version": "2.1.0",
+      "version": "2.1.1",
       "author": "streamcraftlabs",
       "supportedTypes": [
         "movie",
@@ -54,7 +54,7 @@
       "id": "vidlink",
       "name": "VidLink",
       "description": "Global Movies & TV Series up to 4K (MP4 & DASH) from VidLink with built-in multi-language subtitles.",
-      "version": "2.1.0",
+      "version": "2.1.1",
       "author": "streamcraftlabs",
       "supportedTypes": [
         "movie",
@@ -78,7 +78,7 @@
       "id": "vixsrc",
       "name": "VixSrc",
       "description": "Multi-audio original-voice HLS Movies & TV Series from VixSrc with built-in multi-language subtitles.",
-      "version": "2.1.0",
+      "version": "2.1.1",
       "author": "streamcraftlabs",
       "supportedTypes": [
         "movie",
@@ -100,7 +100,7 @@
       "id": "hianime",
       "name": "HiAnime",
       "description": "Original Japanese (Sub) Anime up to 1080p HLS via automatic TMDB to AniList mapping with built-in multi-language subtitles.",
-      "version": "2.1.0",
+      "version": "2.1.1",
       "author": "streamcraftlabs",
       "supportedTypes": [
         "movie",
