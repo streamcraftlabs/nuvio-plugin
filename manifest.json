@@ -1,27 +1,118 @@
 {
-  "name": "Global TMDB Nuvio Plugin",
-  "version": "2.0.2",
-  "description": "Unified global TMDB & IMDb webstream provider (VidRock, VidNest, VidLink, VixSrc, HiAnime) up to 4K (2160p) with built-in multi-language subtitles.",
+  "name": "Global TMDB Nuvio Plugins",
+  "version": "2.1.0",
+  "description": "Multi-provider global TMDB webstream plugins for Nuvio (VidRock, VidNest, VidLink, VixSrc, HiAnime) up to 4K (2160p) with built-in multi-language subtitles.",
   "author": "streamcraftlabs",
   "scrapers": [
     {
-      "id": "tmdbstream",
-      "name": "TMDBStream",
-      "description": "Unified global TMDB & IMDb provider (VidRock, VidNest, VidLink, VixSrc, HiAnime) up to 4K (2160p) with built-in multi-language subtitles.",
-      "version": "2.0.2",
+      "id": "vidrock",
+      "name": "VidRock",
+      "description": "Atlas & Nova original-voice HLS Movies, TV Series & Anime from VidRock with built-in multi-language subtitles.",
+      "version": "2.1.0",
       "author": "streamcraftlabs",
       "supportedTypes": [
         "movie",
         "tv"
       ],
-      "filename": "providers/tmdbstream.js",
+      "filename": "providers/vidrock.js",
       "enabled": true,
       "hasSettings": true,
       "formats": [
         "m3u8",
+        "mp4"
+      ],
+      "logo": "https://www.google.com/s2/favicons?domain=vidrock.net&sz=128",
+      "contentLanguage": [
+        "en"
+      ],
+      "supportsExternalPlayer": true
+    },
+    {
+      "id": "vidnest",
+      "name": "VidNest",
+      "description": "FlixHQ HLS Movies & TV Series up to 4K (2160p/1080p/720p) via VidNest with built-in multi-language subtitles.",
+      "version": "2.1.0",
+      "author": "streamcraftlabs",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "providers/vidnest.js",
+      "enabled": true,
+      "hasSettings": true,
+      "formats": [
+        "m3u8",
+        "mp4"
+      ],
+      "logo": "https://www.google.com/s2/favicons?domain=vidnest.fun&sz=128",
+      "contentLanguage": [
+        "en"
+      ],
+      "supportsExternalPlayer": true
+    },
+    {
+      "id": "vidlink",
+      "name": "VidLink",
+      "description": "Global Movies & TV Series up to 4K (MP4 & DASH) from VidLink with built-in multi-language subtitles.",
+      "version": "2.1.0",
+      "author": "streamcraftlabs",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "providers/vidlink.js",
+      "enabled": true,
+      "hasSettings": true,
+      "formats": [
         "mp4",
+        "m3u8",
         "mpd"
       ],
+      "logo": "https://www.google.com/s2/favicons?domain=vidlink.pro&sz=128",
+      "contentLanguage": [
+        "en"
+      ],
+      "supportsExternalPlayer": true
+    },
+    {
+      "id": "vixsrc",
+      "name": "VixSrc",
+      "description": "Multi-audio original-voice HLS Movies & TV Series from VixSrc with built-in multi-language subtitles.",
+      "version": "2.1.0",
+      "author": "streamcraftlabs",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "providers/vixsrc.js",
+      "enabled": true,
+      "hasSettings": true,
+      "formats": [
+        "m3u8"
+      ],
+      "logo": "https://www.google.com/s2/favicons?domain=vixsrc.to&sz=128",
+      "contentLanguage": [
+        "en"
+      ],
+      "supportsExternalPlayer": true
+    },
+    {
+      "id": "hianime",
+      "name": "HiAnime",
+      "description": "Original Japanese (Sub) Anime up to 1080p HLS via automatic TMDB to AniList mapping with built-in multi-language subtitles.",
+      "version": "2.1.0",
+      "author": "streamcraftlabs",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "providers/hianime.js",
+      "enabled": true,
+      "hasSettings": true,
+      "formats": [
+        "m3u8"
+      ],
+      "logo": "https://www.google.com/s2/favicons?domain=vidnest.fun&sz=128",
       "contentLanguage": [
         "en"
       ],
