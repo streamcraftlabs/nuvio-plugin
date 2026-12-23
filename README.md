@@ -4,6 +4,7 @@
 ![Quality](https://img.shields.io/badge/Quality-Up%20to%204K-8B5CF6?style=for-the-badge)
 ![Zero Server](https://img.shields.io/badge/Hosting-jsDelivr%20CDN-10B981?style=for-the-badge)
 [![GitHub Stars](https://img.shields.io/github/stars/streamcraftlabs/nuvio-plugin?style=for-the-badge&color=F59E0B)](https://github.com/streamcraftlabs/nuvio-plugin/stargazers)
+[![Issues & Requests](https://img.shields.io/badge/Issues%20%26-Requests-EC4899?style=for-the-badge)](https://github.com/streamcraftlabs/nuvio-plugin/issues/new/choose)
 
 Unified **TMDBStream** webstream plugin for **Nuvio** — combines **VidRock**, **VidNest**, **VidLink**, **VixSrc**, and **HiAnime** into a single fast parallel provider up to **4K (2160p)** with built-in multi-language subtitles.
 
