@@ -16,9 +16,9 @@ If you find these plugins useful, please consider giving this repository a **⭐
 
 ### Card / Google Pay / Apple Pay / PayPal (Instant)
 
-[![Support via SociaBuzz](https://img.shields.io/badge/Donate-Card%20%2F%20GPay%20%2F%20PayPal-10B981?style=for-the-badge)](https://sociabuzz.com/craftlabdigital/tribe)
+[![Support via SociaBuzz](https://img.shields.io/badge/Donate-Card%20%2F%20GPay%20%2F%20PayPal-10B981?style=for-the-badge)](https://sociabuzz.com/craftlabdigital/support)
 
-Instant checkout via **Google Pay**, **Apple Pay**, **Visa / Mastercard**, **PayPal**, or regional e-wallets *(no account required)*: **[sociabuzz.com/craftlabdigital/tribe](https://sociabuzz.com/craftlabdigital/tribe)**
+Instant checkout via **Google Pay**, **Apple Pay**, **Visa / Mastercard**, **PayPal**, or regional e-wallets *(no account required)*: **[sociabuzz.com/craftlabdigital/support](https://sociabuzz.com/craftlabdigital/support)**
 
 > **Supporter Code (1-Provider Auto Cloud-Sync):** Get your code at **[craftsync.craftsync-worker.workers.dev/support](https://craftsync.craftsync-worker.workers.dev/support)**, paste it into the Message box on SociaBuzz, then enter the same `CL-XXXXXX` code in **ANY 1 provider's Settings → Supporter Code** — it automatically hides the weekly reminder for **30 days** across all other providers on your connection.
 
